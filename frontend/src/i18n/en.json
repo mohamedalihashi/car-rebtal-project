@@ -1,0 +1,54 @@
+{
+    "common": {
+        "login": "Login",
+        "register": "Register",
+        "logout": "Logout",
+        "dashboard": "Dashboard",
+        "cars": "Cars",
+        "bookings": "Bookings",
+        "profile": "Profile",
+        "search": "Search",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "save": "Save",
+        "delete": "Delete",
+        "status": "Status",
+        "actions": "Actions"
+    },
+    "home": {
+        "hero_title": "Find Your Perfect Ride",
+        "hero_subtitle": "Luxury and affordable cars for rent. Best prices guaranteed.",
+        "book_now": "Book Now",
+        "view_cars": "View All Cars"
+    },
+    "cars": {
+        "available": "Available",
+        "rented": "Rented",
+        "maintenance": "Maintenance",
+        "daily_rate": "per day",
+        "hourly_rate": "per hour",
+        "specifications": "Specifications",
+        "features": "Features",
+        "book_this_car": "Book This Car"
+    },
+    "booking": {
+        "start_date": "Start Date",
+        "end_date": "End Date",
+        "total_cost": "Total Cost",
+        "pending": "Pending",
+        "confirmed": "Confirmed",
+        "cancelled": "Cancelled",
+        "completed": "Completed"
+    },
+    "admin": {
+        "overview": "Overview",
+        "fleet": "Fleet Management",
+        "bookings": "Reservations",
+        "customers": "Customers",
+        "maintenance": "Maintenance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "logout": "Log out",
+        "lang_toggle": "Somali Language"
+    }
+}

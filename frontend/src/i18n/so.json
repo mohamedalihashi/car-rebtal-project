@@ -1,0 +1,54 @@
+{
+    "common": {
+        "login": "Soo gal",
+        "register": "Isqor",
+        "logout": "Kabax",
+        "dashboard": "Dashboard-ka",
+        "cars": "Baabuurta",
+        "bookings": "Boos-qabsashada",
+        "profile": "Profile-ka",
+        "search": "Raadi",
+        "cancel": "Jooji",
+        "confirm": "Xaqiiji",
+        "save": "Keydi",
+        "delete": "Tirtir",
+        "status": "Xaaladda",
+        "actions": "Waxqabadyada"
+    },
+    "home": {
+        "hero_title": "Raadi Baabuurkaaga ugu Habboon",
+        "hero_subtitle": "Baabuur raaxo iyo kuwa jaban oo kiro ah. Qiimaha ugu fiican waa laguu dammaanad qaaday.",
+        "book_now": "Hadda Qabso",
+        "view_cars": "Arag Dhammaan Baabuurta"
+    },
+    "cars": {
+        "available": "Wuu bannaan yahay",
+        "rented": "Kiro baa lagu qaatay",
+        "maintenance": "Dayactir buu ku jiraa",
+        "daily_rate": "maalintii",
+        "hourly_rate": "saacaddii",
+        "specifications": "Faahfaahinta",
+        "features": "Astaamaha",
+        "book_this_car": "Qabso Baabuurkan"
+    },
+    "booking": {
+        "start_date": "Taariikhda Bilowga",
+        "end_date": "Taariikhda Dhamaadka",
+        "total_cost": "Wajibaadka Guud",
+        "pending": "Wali waa sugayaa",
+        "confirmed": "Waa la xaqiijiyay",
+        "cancelled": "Waa la joojiyay",
+        "completed": "Waa la dhameeyay"
+    },
+    "admin": {
+        "overview": "Guudmar",
+        "fleet": "Maaraynta Baabuurta",
+        "bookings": "Boos-qabashada",
+        "customers": "Macaamiisha",
+        "maintenance": "Dayactirka",
+        "reports": "Warbixinnada",
+        "settings": "Habsocodka",
+        "logout": "Kabax",
+        "lang_toggle": "Af Ingiriis"
+    }
+}
